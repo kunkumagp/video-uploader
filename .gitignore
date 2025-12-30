@@ -1,0 +1,35 @@
+# Video files directory
+files/
+
+# Environment variables (SENSITIVE - contains API keys and secrets)
+.env
+
+# Credentials and authentication tokens (SENSITIVE)
+credentials.json
+youtube_token.pickle
+*.pickle
+
+# API configuration files with secrets (SENSITIVE)
+tiktok_config.json
+accounts_config.json
+
+# Log files (may contain sensitive info)
+upload_log.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride

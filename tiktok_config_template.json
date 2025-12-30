@@ -1,0 +1,11 @@
+{
+  "client_key": "YOUR_TIKTOK_CLIENT_KEY_HERE",
+  "client_secret": "YOUR_TIKTOK_CLIENT_SECRET_HERE",
+  "redirect_uri": "http://localhost:8000/callback",
+  "notes": {
+    "how_to_get": "Get these from https://developers.tiktok.com/apps after creating your app",
+    "privacy_default": "private",
+    "max_duration_seconds": 60,
+    "supported_formats": ["mp4", "mov", "webm"]
+  }
+}
